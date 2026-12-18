@@ -1,0 +1,3 @@
+# Solar Pro 4 handoff prompt
+
+Read all files under `skill/`, then use only the frozen evidence in `data/` and `experiment/` to write a concise English report. Do not invent missing CTD/ChEMBL records. Use tables and figures as the primary communication format. State database roles, identifier joins, evidence status, AO 613 selection, AO 896 comparison, limitations, and the ChEMBL access limitation. Distinguish observed database overlap from computational prioritization and experimentally demonstrated interaction. Do not label any combination synergistic, additive, or antagonistic without direct supporting evidence. Keep the report under 20 pages and preferably much shorter.

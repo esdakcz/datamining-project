@@ -1,0 +1,2 @@
+record_id,substance_name,incb_ids,schedule,pubchem_cid,pubchem_inchikey,source_db,source_record_id,record_type,target_or_gene_id,aop_node_id,join_identifier,join_condition,evidence_level,claim_status,source_url,retrieval_date,notes
+,,,,,,,,,,,,,,,,,

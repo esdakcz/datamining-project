@@ -1,0 +1,14 @@
+aop_id,event_id,event_type,event_title,relationship_or_role,evidence_status,source_url
+10,667,MIE,Binding at picrotoxin site of ionotropic GABA receptor,initiating event,verified,https://aopwiki.org/aops/10
+10,64,KE,Reduction of ionotropic GABA receptor chloride channel conductance,downstream KE,verified,https://aopwiki.org/aops/10
+10,669,KE,Reduction of neuronal synaptic inhibition,downstream KE,verified,https://aopwiki.org/aops/10
+10,682,KE,Generation of amplified excitatory postsynaptic potential,downstream KE,verified,https://aopwiki.org/aops/10
+10,616,KE,Occurrence of a paroxysmal depolarizing shift,downstream KE,verified,https://aopwiki.org/aops/10
+10,613,AO,Occurrence of epileptic seizure,adverse outcome,verified,https://aopwiki.org/aops/10
+3,888,MIE,Binding of inhibitor to NADH-ubiquinone oxidoreductase complex I,initiating event,verified,https://aopwiki.org/aops/3
+3,887,KE,Inhibition of NADH-ubiquinone oxidoreductase complex I,downstream KE,verified,https://aopwiki.org/aops/3
+3,177,KE,Increase of mitochondrial dysfunction,downstream KE,verified,https://aopwiki.org/aops/3
+3,889,KE,Impaired proteostasis,downstream KE,verified,https://aopwiki.org/aops/3
+3,188,KE,Neuroinflammation,downstream KE,verified,https://aopwiki.org/aops/3
+3,890,KE,Degeneration of dopaminergic neurons of nigrostriatal pathway,downstream KE,verified,https://aopwiki.org/aops/3
+3,896,AO,Parkinsonian motor deficits,adverse outcome,verified,https://aopwiki.org/aops/3

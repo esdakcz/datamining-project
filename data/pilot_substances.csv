@@ -1,0 +1,9 @@
+ids_code,schedule,name,pubchem_cid,inchi_key,selection_reason,source
+NC 004,Schedule I,COCAINE,446220,ZPUCINDJVBIVPJ-LJISPDSOSA-N,well-defined PubChem identity and neuroactive pharmacology,INCB_PubChem_대조표.xlsx
+NF 001,Schedule I,FENTANYL,3345,PJMPHNIQZUBGLI-UHFFFAOYSA-N,well-defined PubChem identity and opioid target relevance,INCB_PubChem_대조표.xlsx
+NM 002,Schedule I,METHADONE,4095,USSIQXCVUWKGNF-UHFFFAOYSA-N,well-defined PubChem identity and opioid target relevance,INCB_PubChem_대조표.xlsx
+PM 011,Schedule I,MDMA,1615,SHXWCVYOXRDMCX-UHFFFAOYSA-N,well-defined PubChem identity and neuropsychiatric relevance,INCB_PubChem_대조표.xlsx
+PM 005,Schedule II,METAMFETAMINE,10836,MYWUZJCMWCOHBA-VIFPVBQESA-N,well-defined PubChem identity and dopaminergic relevance,INCB_PubChem_대조표.xlsx
+PP 005,Schedule II,PHENCYCLIDINE,6468,JTJMJGYZQZDUJJ-UHFFFAOYSA-N,well-defined PubChem identity and glutamatergic relevance,INCB_PubChem_대조표.xlsx
+PC 005,Schedule IV,CLONAZEPAM,2802,DGBIGWXXNGSACT-UHFFFAOYSA-N,well-defined PubChem identity and GABAergic relevance,INCB_PubChem_대조표.xlsx
+PD 006,Schedule IV,DIAZEPAM,3016,AAOVKJBEBIDNHE-UHFFFAOYSA-N,well-defined PubChem identity and GABAergic relevance,INCB_PubChem_대조표.xlsx

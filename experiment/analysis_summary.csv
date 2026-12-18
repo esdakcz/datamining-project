@@ -1,0 +1,6 @@
+analysis,question,result,interpretation_limit,source_file
+AO selection,Which AO is most auditable?,AO 613 selected,AOP suitability is not substance-specific toxicity,ao_decision_log.md
+AOP structure,What events precede the AO?,AOP 10 contains 1 MIE,4 KEs,1 AO,Mechanistic scaffold only,aop_network_evidence.csv
+Pilot identity,Which substances have usable anchors?,8 pilot rows have CID and InChIKey,Identity does not establish target or toxicity,pilot_substances.csv
+DB connection,Are CTD/ChEMBL target joins verified?,No complete row-level target joins yet,Do not infer missing records or interactions,connection_evidence.csv
+Combination screen,Which pair has the clearest shared neurotoxic mechanism?,Clonazepam + diazepam prioritized,Shared GABA-A mechanism supports prioritization but not proven synergy,candidate_combination_evidence.csv

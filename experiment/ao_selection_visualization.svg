@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="1100" height="560" fill="white"/><style>text{font-family:Arial,sans-serif;fill:#1f2937}.h{font-size:22px;font-weight:bold}.s{font-size:15px}.v{font-size:14px}</style>
+<text x="40" y="38" class="h">AO candidate selection: evidence status and decision path</text>
+<text x="40" y="65" class="s">Verified = source-supported; provisional = must be tested; uncertain = source conflict or incomplete extraction</text>
+<rect x="40" y="100" width="220" height="100" rx="12" fill="#dbeafe" stroke="#2563eb"/><text x="60" y="130" class="h">Stage 1</text><text x="60" y="158" class="s">Four neuro-relevant</text><text x="60" y="180" class="s">AOP candidates</text>
+<line x1="260" y1="150" x2="330" y2="150" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<rect x="330" y="100" width="260" height="100" rx="12" fill="#dcfce7" stroke="#16a34a"/><text x="350" y="130" class="h">Stage 2</text><text x="350" y="158" class="s">Compare 613 vs 896 first</text><text x="350" y="180" class="s">Keep 341/352 as context</text>
+<line x1="590" y1="150" x2="660" y2="150" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<rect x="660" y="100" width="380" height="100" rx="12" fill="#fef3c7" stroke="#d97706"/><text x="680" y="130" class="h">Stage 3</text><text x="680" y="158" class="s">Provisional: 613 preferred</text><text x="680" y="180" class="s">Pending CTD/ChEMBL counts</text>
+<text x="60" y="260" class="h">Candidate evidence map</text>
+<text x="60" y="295" class="s">AO 613 — verified AOP mechanism; narrow endpoint</text><rect x="60" y="310" width="250" height="22" fill="#16a34a"/><text x="320" y="327" class="v">first comparison</text>
+<text x="60" y="365" class="s">AO 896 — verified AOP mechanism; mitochondrial route</text><rect x="60" y="380" width="250" height="22" fill="#16a34a"/><text x="320" y="397" class="v">first comparison</text>
+<text x="60" y="435" class="s">AO 341 — verified event; broader cognition outcome</text><rect x="60" y="450" width="180" height="22" fill="#f59e0b"/><text x="250" y="467" class="v">second priority</text>
+<text x="600" y="295" class="s">AO 352 — neurodegeneration; AO/KE status conflict</text><rect x="600" y="310" width="180" height="22" fill="#dc2626"/><text x="790" y="327" class="v">uncertain</text>
+<text x="600" y="380" class="s">CTD/ChEMBL candidate-level counts</text><rect x="600" y="395" width="300" height="22" fill="#f59e0b"/><text x="910" y="412" class="v">not yet extracted</text>
+<text x="600" y="465" class="s">Conclusion: recommendation is provisional</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#374151"/></marker></defs></svg>

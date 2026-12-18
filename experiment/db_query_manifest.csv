@@ -1,0 +1,6 @@
+database,question,identifier,query_or_endpoint,expected_output,status
+PubChem,Does the selected INCB identity resolve to the supplied structure?,CID,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/{CID}/property/CanonicalSMILES,IsomericSMILES,InChI,InChIKey,Formula,MolecularWeight/JSON,validated from supplied workbook
+ChEMBL,Which molecule and target records are available for the selected name?,name,https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact={NAME},molecule_chembl_id and structure properties,query pending
+ChEMBL,Which mechanisms and targets are linked to a selected molecule?,ChEMBL molecule ID,https://www.ebi.ac.uk/chembl/api/data/mechanism.json?molecule_chembl_id={CHEMBL_ID},target and mechanism rows,query pending
+ChEMBL,Which activity/assay records support target linkage?,ChEMBL molecule ID,https://www.ebi.ac.uk/chembl/api/data/activity.json?molecule_chembl_id={CHEMBL_ID},assay,target,standard_type,standard_value,query pending
+CTD,Which curated chemical-gene, phenotype, disease, and pathway records exist?,CTD chemical identifier,https://ctdbase.org/detail.go?type=chem&acc={CTD_ID},linked curated records and citations,query pending

@@ -1,0 +1,2 @@
+compound_a,compound_b,incb_a,incb_b,pubchem_cid_a,pubchem_cid_b,shared_mechanism,observed_overlap,interpretation,source_a,source_b,confidence
+CLONAZEPAM,DIAZEPAM,PC 005,PD 006,2802,3016,GABA-A receptor positive modulation and enhanced inhibitory neurotransmission,shared benzodiazepine/GABA-A mechanism described in individual compound records,prioritized shared-system hypothesis; no AOP 10 activation or mixture effect demonstrated,https://pubchem.ncbi.nlm.nih.gov/compound/2802,https://pubchem.ncbi.nlm.nih.gov/compound/3016,low

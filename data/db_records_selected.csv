@@ -1,0 +1,8 @@
+database,compound,pubchem_cid,external_id,record_type,shared_node_or_function,source_url,evidence_status
+PubChem,CLONAZEPAM,2802,CHEMBL452,identifier cross-reference,GABA-A receptor modulation,https://pubchem.ncbi.nlm.nih.gov/compound/2802,verified
+PubChem,DIAZEPAM,3016,CHEMBL12,identifier cross-reference,GABA-A receptor modulation,https://pubchem.ncbi.nlm.nih.gov/compound/3016,verified
+ChEMBL,CLONAZEPAM,2802,CHEMBL452,molecule identifier,GABAergic benzodiazepine ligand,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL452,verified by PubChem cross-reference
+ChEMBL,DIAZEPAM,3016,CHEMBL12,molecule identifier,GABAergic benzodiazepine ligand,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12,verified by ChEMBL-linked record
+PDB/EMDB,DIAZEPAM,3016,6HUP/EMD-0283,protein–ligand structure,human GABAA receptor complex,https://www.ebi.ac.uk/emdb/EMD-0283,official structure record
+AOP-Wiki,CLONAZEPAM,2802,AO 613,mechanistic endpoint,inhibitory neurotransmission to seizure,https://aopwiki.org/aops/10,mechanistic mapping
+AOP-Wiki,DIAZEPAM,3016,AO 613,mechanistic endpoint,inhibitory neurotransmission to seizure,https://aopwiki.org/aops/10,mechanistic mapping
